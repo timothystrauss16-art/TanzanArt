@@ -29,6 +29,7 @@ Ghost Boy is a gentle, smiling ghost in a hoodie and headphones who feels unseen
 |---|---|
 | **Head** | Large smooth white egg/marshmallow shape, about half the body height. No ears, no nose. |
 | **Cowlick** | One soft swoop on the upper-left of the forehead. It is the silhouette signature, so keep it on the left. |
+| **Gender read** | Ghost Boy is **male**. Closed or happy eyes are plain thick lines or arcs: no eyelashes, no eyebrows, no lines above the eyes. |
 | **Eyes** | Two tall black ovals, no pupils. Slight violet shine in the original design only. |
 | **Mouth** | Tiny thin curved smile (default). A flat line = focus or numbness. A small open "o" = surprise. The mouth carries all emotion. |
 | **Cheeks** | Soft pink or peach blush circles. Always present. |

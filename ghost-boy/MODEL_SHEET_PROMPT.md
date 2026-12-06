@@ -10,7 +10,7 @@ Use with `reference/ghost-boy-original-design.jpg` as the reference image whenev
 Ghost Boy: a chibi cartoon ghost character. Large smooth white egg-shaped head, about half of his body height, with one soft swooping cowlick on the upper LEFT of the forehead. No ears, no nose. Two tall black oval eyes with no pupils. A tiny thin curved smile. Soft pink blush circles on the cheeks. White mitten-like gloved hands with simple finger lines. He wears a red-orange hoodie with the hood always up and cream drawstrings, a cream varsity number "21" on the chest, an open teal-green varsity bomber jacket with snap buttons and orange cuff trim, dark navy jeans and brown casual shoes. Large over-ear brown wood-grain headphones with concentric rings. The wired cable drops from the left headphone cup and runs down into his jacket pocket (it never trails to the ground and never goes into the trouser hems). Chunky torso, short stubby limbs. Clean dark outlines, soft painterly shading, 2D animated-film look.
 ```
 
-**Negative / avoid:** nose, ears, pupils in the eyes, visible mouth teeth, cowlick on the right, wireless earbuds, cable dangling on the floor, cable running into the trouser bottoms or shoes, hood down, changing the number from 21, realistic human proportions, extra fingers, text other than "21".
+**Negative / avoid:** eyelashes, eyebrows, extra arcs above closed eyes, anything that makes him look female (he is a MALE character), nose, ears, pupils in the eyes, visible mouth teeth, cowlick on the right, wireless earbuds, cable dangling on the floor, cable running into the trouser bottoms or shoes, hood down, changing the number from 21, realistic human proportions, extra fingers, text other than "21".
 
 ---
 
@@ -117,3 +117,13 @@ Generated with the original design as the reference and the cable rule in the pr
 
 **Known quirks in v3a:** a small curled hood tail appears (brown here, dark blue in the original; decide whether it is canon and, if so, which colour), the eyes carry small white highlights, and one hand is in the pocket while the other is tucked away, so the hands are not fully shown.
 **Next (v4):** lock the hood-tail decision, then regenerate the expression row at a larger size.
+
+### Male-reading fix for closed-eye expressions (6 Dec 2026)
+In v3a, expressions 4 and 5 (eyes closed) had thin eyelash-like arcs above the eyes, which read as a girl. **Ghost Boy is a male character.**
+
+**Rule:** closed or happy eyes are **plain, thick, blunt dark lines or simple arcs**. No eyelashes, no eyebrows, no lines above the eyes, no lip colour. The face stays a plain white egg shape. This is also added to the negative list above.
+
+- **`reference/ghost-boy-expressions-v4a-plain-lines.jpg`**: closed eyes as plain thick lines. Cleanest and most neutral. **Recommended for expressions 4 and 5.**
+- **`reference/ghost-boy-expressions-v4b-bar-and-caret.jpg`**: expression 4 as sleepy bars (a bit robotic), expression 5 as thick ^ ^ arcs with a wide smile (cute and readable, but check it doesn't read girlish to you).
+
+**Warning:** both v4 sheets drifted on the outfit. The jacket is blue like the original design, not the teal in v3a, and the eyes have a brown gradient. Use them only as a reference for the eye and mouth shapes, not for colours. Use v3a for the body, outfit and cable.
