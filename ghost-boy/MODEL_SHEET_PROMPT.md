@@ -1,0 +1,98 @@
+# GHOST BOY — Model Sheet & Reusable Image Prompts
+
+Use with `reference/ghost-boy-original-design.jpg` as the reference image whenever the tool allows one. The reference locks the face and proportions better than words can.
+
+---
+
+## 1. Master character block (paste at the start of EVERY prompt)
+
+```
+Ghost Boy: a chibi cartoon ghost character. Large smooth white egg-shaped head, about half of his body height, with one soft swooping cowlick on the upper LEFT of the forehead. No ears, no nose. Two tall black oval eyes with no pupils. A tiny thin curved smile. Soft pink blush circles on the cheeks. White mitten-like gloved hands with simple finger lines. He wears a red-orange hoodie with the hood always up and cream drawstrings, a cream varsity number "21" on the chest, an open teal-green varsity bomber jacket with snap buttons and orange cuff trim, dark navy jeans and brown casual shoes. Large over-ear brown wood-grain headphones with concentric rings and a wired cable trailing behind. Chunky torso, short stubby limbs. Clean dark outlines, soft painterly shading, 2D animated-film look.
+```
+
+**Negative / avoid:** nose, ears, pupils in the eyes, visible mouth teeth, cowlick on the right, wireless earbuds, hood down, changing the number from 21, realistic human proportions, extra fingers, text other than "21".
+
+---
+
+## 2. Model sheet prompt (turnaround + expressions)
+
+```
+Character model sheet on a plain off-white background, neatly laid out with thin labels.
+[MASTER CHARACTER BLOCK]
+Top row: full-body turnaround, same size, front view, three-quarter view, side view and back view, standing relaxed with hands in jacket pockets.
+Middle row: five head-and-shoulder expressions: default gentle smile, flat-line focused mouth, small open "o" surprised mouth, eyes closed peaceful smile, big warm smile.
+Bottom row: small color palette swatches (hoodie red-orange, teal jacket, white head, brown headphones, pink blush) and three props: a small instant Polaroid-style camera, a notebook with a pencil, a slice of carrot cake with a mug of coffee.
+Consistent character design on every view. Clean lines, flat white background, professional animation model sheet.
+```
+
+**Aspect ratio:** 16:9 landscape (or 3:2).
+
+---
+
+## 3. Reusable scene template
+
+```
+[MASTER CHARACTER BLOCK]
+Scene: [WHAT HE IS DOING], in [SETTING].
+Mood and lighting: [MOOD LIGHTING].
+Camera: [SHOT TYPE].
+Keep the character identical to the reference image.
+```
+
+### Mood lighting presets
+
+| Mood | Lighting text |
+|---|---|
+| Cozy | warm amber lamp light, golden highlights, soft shadows |
+| Focus | cool teal ambient light, soft screen glow |
+| Lonely / reflective | blue fog, dusk, muted blue tones, pale face reflecting blue |
+| Peace | sunset orange-pink and gold, long soft shadows |
+| Dream | deep purple night, soft glowing highlights |
+| Café (Daai Ou Dae) | dusk plum, rose, coral, gold and sand palette, Atlantic blue accents |
+
+### Ready-to-use scene lines
+
+1. **Night Diary:** sitting on a low stone ledge in a foggy park writing in a small notebook, headphones on, cable trailing behind.
+2. **Table 21:** sitting at a small wooden café corner table with a slice of carrot cake, a coffee mug, a notebook and an instant camera, warm window light.
+3. **Kiekie moment:** holding up a Polaroid-style photo that shows two sets of footprints and a heart drawn in beach sand at sunset, no people in the photo.
+4. **Sunset walk:** walking along the Atlantic shore at sunset with his hands in his jacket pockets, seagulls above.
+5. **Astronaut dream:** lying in bed under a blue blanket with headphones on, an astronaut-in-red-flowers poster on the wall behind him, a green digital alarm clock on the bedside table.
+6. **Gallery guide:** standing quietly beside a framed hyper-realistic wildlife painting on a café wall, looking up at it with his head tilted.
+7. **Mask moment:** both hands raised in front of his face forming a simple mask gesture, eyes still visible, soft smile showing through.
+
+---
+
+## 4. Consistency rules
+
+1. Always start with the **master character block**.
+2. Always use the **reference image** when the tool allows it.
+3. Generate several at once and pick the one closest to the model sheet.
+4. Fix drift by adding the specific correction (for example "cowlick on the left") instead of rewriting the prompt.
+5. Keep text out of images. Add titles and labels later in a design tool.
+6. Save the chosen model sheet in `reference/` and use it as the reference from then on.
+
+## 5. Cafe-specific variants (Daai Ou Dae)
+
+- **Kiekie sticker:** Ghost Boy holding a Polaroid frame, transparent background, flat 2-3 colour, for cups and stamps.
+- **Heat-reveal cup art:** single-colour line art of his head silhouette with cowlick and hood.
+- **Menu spot illustrations:** small head-and-shoulders drawings with a dish or drink, white background.
+- **Table 21 sign:** simple icon of headphones and the number 21.
+
+---
+
+## 6. Generation log
+
+### v1 — `reference/ghost-boy-model-sheet-v1.jpg` (6 Dec 2026)
+Generated from the section 2 prompt, **text only**: the reference image could not be uploaded from this environment, so the model never saw the original design.
+
+**What worked:** turnaround (front, 3/4, side, back), five expressions, palette swatches, props (instant camera, notebook, carrot cake and coffee), the teal jacket and "21" hoodie, wired brown headphones.
+
+**Drift from the canonical design (fix in v2 with the reference image attached):**
+- The cowlick reads as a faint, semi-transparent blob inside the hood, not a bold white swoop that sits on top of the head.
+- The head sits deep inside the hood. In the original, the head is larger and the hood frames it.
+- The hoodie is more orange than the original, and the cheeks are fainter.
+- The jacket has striped cuffs instead of plain orange trim.
+- One expression (the big laughing smile) is off-model, since the character's default is a small thin smile.
+- The side view shows the 21 partly hidden.
+
+**v2 prompt additions:** "bold opaque white cowlick that sits ON TOP of the hood and head, clearly visible", "head larger than the hood opening, hood framing the face", "plain orange cuff trim, no stripes".
