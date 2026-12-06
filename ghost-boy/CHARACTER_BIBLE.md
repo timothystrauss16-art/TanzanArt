@@ -37,7 +37,7 @@ Ghost Boy is a gentle, smiling ghost in a hoodie and headphones who feels unseen
 | **"21"** | Cream varsity number on the hoodie chest. Never remove it. |
 | **Jacket** | Teal/green varsity-bomber with snap buttons and orange cuff trim. Navy with red-white stripes in the original. |
 | **Bottoms / shoes** | Dark navy jeans (or shorts in the original) and brown casual shoes. |
-| **Headphones** | Large over-ear, brown wood-grain look with concentric rings. **Wired**, with the cable always trailing. |
+| **Headphones** | Large over-ear, brown wood-grain look with concentric rings. **Wired.** The cable runs from the headphone cup down into his **jacket pocket** (trouser pocket is the alternative). It never trails on the ground and never runs into the trouser hems. |
 | **Hood tail** | The original has a small curl at the back of the hood. Optional. Decide if canon. |
 | **Proportions** | Chibi: big head, chunky torso, short stubby limbs. |
 
@@ -62,7 +62,7 @@ Ghost Boy is a gentle, smiling ghost in a hoodie and headphones who feels unseen
 - [ ] Cowlick is on the **left**.
 - [ ] Eyes are tall ovals, not circles.
 - [ ] "21" is always on the hoodie.
-- [ ] Headphones are wired and brown.
+- [ ] Headphones are wired and brown, with the cable ending in a pocket (never trailing to the floor or the trouser hems).
 - [ ] Hood is up.
 - [ ] Jacket colour matches the scene (teal default).
 

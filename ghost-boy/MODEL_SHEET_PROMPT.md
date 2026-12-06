@@ -7,10 +7,10 @@ Use with `reference/ghost-boy-original-design.jpg` as the reference image whenev
 ## 1. Master character block (paste at the start of EVERY prompt)
 
 ```
-Ghost Boy: a chibi cartoon ghost character. Large smooth white egg-shaped head, about half of his body height, with one soft swooping cowlick on the upper LEFT of the forehead. No ears, no nose. Two tall black oval eyes with no pupils. A tiny thin curved smile. Soft pink blush circles on the cheeks. White mitten-like gloved hands with simple finger lines. He wears a red-orange hoodie with the hood always up and cream drawstrings, a cream varsity number "21" on the chest, an open teal-green varsity bomber jacket with snap buttons and orange cuff trim, dark navy jeans and brown casual shoes. Large over-ear brown wood-grain headphones with concentric rings and a wired cable trailing behind. Chunky torso, short stubby limbs. Clean dark outlines, soft painterly shading, 2D animated-film look.
+Ghost Boy: a chibi cartoon ghost character. Large smooth white egg-shaped head, about half of his body height, with one soft swooping cowlick on the upper LEFT of the forehead. No ears, no nose. Two tall black oval eyes with no pupils. A tiny thin curved smile. Soft pink blush circles on the cheeks. White mitten-like gloved hands with simple finger lines. He wears a red-orange hoodie with the hood always up and cream drawstrings, a cream varsity number "21" on the chest, an open teal-green varsity bomber jacket with snap buttons and orange cuff trim, dark navy jeans and brown casual shoes. Large over-ear brown wood-grain headphones with concentric rings. The wired cable drops from the left headphone cup and runs down into his jacket pocket (it never trails to the ground and never goes into the trouser hems). Chunky torso, short stubby limbs. Clean dark outlines, soft painterly shading, 2D animated-film look.
 ```
 
-**Negative / avoid:** nose, ears, pupils in the eyes, visible mouth teeth, cowlick on the right, wireless earbuds, hood down, changing the number from 21, realistic human proportions, extra fingers, text other than "21".
+**Negative / avoid:** nose, ears, pupils in the eyes, visible mouth teeth, cowlick on the right, wireless earbuds, cable dangling on the floor, cable running into the trouser bottoms or shoes, hood down, changing the number from 21, realistic human proportions, extra fingers, text other than "21".
 
 ---
 
@@ -105,3 +105,15 @@ Both were generated with `ghost-boy-original-design.jpg` attached as the referen
 
 **Recommended:** use **v2b** as the main reference and v2a for the turnaround and expressions.
 **Still to fix:** both use sneakers and a puffier jacket than the original, and both lack the original's hood tail. Add "brown casual shoes, not sneakers" and a "flat-line mouth" expression in v3.
+
+### Cable rule (6 Dec 2026)
+The headphone cable must **end in a pocket**, jacket pocket by default or trouser pocket as the alternative. It must never run into the trouser hems, trail on the floor or dangle loose. This is now part of the master character block and the negative list above.
+
+### v3a and v3b — cable-into-pocket fix (6 Dec 2026)
+Generated with the original design as the reference and the cable rule in the prompt. Also fixed: brown leather shoes instead of sneakers, plain orange cuffs, a flat-mouth expression, and a bolder cowlick.
+
+- **`reference/ghost-boy-model-sheet-v3a-jacket-pocket.jpg`**: the cable drops from the left headphone cup and runs into the jacket pocket in the front, three-quarter and side views. Clean and readable. **Recommended as the new main reference.**
+- **`reference/ghost-boy-model-sheet-v3b-trouser-pocket.jpg`**: cable into the jeans pocket. The cable is a messy scribble at the jacket hem in the hero view and there are paint-like smudges on the jacket, so it is the weaker option.
+
+**Known quirks in v3a:** a small curled hood tail appears (brown here, dark blue in the original; decide whether it is canon and, if so, which colour), the eyes carry small white highlights, and one hand is in the pocket while the other is tucked away, so the hands are not fully shown.
+**Next (v4):** lock the hood-tail decision, then regenerate the expression row at a larger size.
