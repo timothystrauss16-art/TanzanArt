@@ -96,3 +96,12 @@ Generated from the section 2 prompt, **text only**: the reference image could no
 - The side view shows the 21 partly hidden.
 
 **v2 prompt additions:** "bold opaque white cowlick that sits ON TOP of the hood and head, clearly visible", "head larger than the hood opening, hood framing the face", "plain orange cuff trim, no stripes".
+
+### v2a and v2b — with the original design as reference (6 Dec 2026)
+Both were generated with `ghost-boy-original-design.jpg` attached as the reference image. The cowlick is now bold, opaque and on the left, the head is larger than the hood opening, and the jacket cuffs are plain orange.
+
+- **`reference/ghost-boy-model-sheet-v2a.jpg`**: a clean four-view turnaround and five head expressions in a row, with palette and props. Best for expression variety and the turnaround. Eyes have a purple gradient, and the shoes are sneakers.
+- **`reference/ghost-boy-model-sheet-v2b.jpg`**: a large hero front view with labels, plus three-quarter, side, back, expressions, colours and props. Closest to the original's face and mood (large black eyes with highlights, strong cowlick). Weakness: expression heads are small and cropped, and the flat-mouth expression is missing.
+
+**Recommended:** use **v2b** as the main reference and v2a for the turnaround and expressions.
+**Still to fix:** both use sneakers and a puffier jacket than the original, and both lack the original's hood tail. Add "brown casual shoes, not sneakers" and a "flat-line mouth" expression in v3.
