@@ -127,3 +127,15 @@ In v3a, expressions 4 and 5 (eyes closed) had thin eyelash-like arcs above the e
 - **`reference/ghost-boy-expressions-v4b-bar-and-caret.jpg`**: expression 4 as sleepy bars (a bit robotic), expression 5 as thick ^ ^ arcs with a wide smile (cute and readable, but check it doesn't read girlish to you).
 
 **Warning:** both v4 sheets drifted on the outfit. The jacket is blue like the original design, not the teal in v3a, and the eyes have a brown gradient. Use them only as a reference for the eye and mouth shapes, not for colours. Use v3a for the body, outfit and cable.
+
+### v5a and v5b — full sheet with the male-reading eye fix (6 Dec 2026)
+Generated with three references: v3a (body, outfit, cable), v4a (expression shapes) and the original design. Teal jacket, brown leather shoes, cable into the jacket pocket, plain orange cuffs, labelled expression row.
+
+- **`reference/ghost-boy-model-sheet-v5b-labelled-FINAL-DRAFT.jpg`**: **recommended.** It has section labels (Three-Quarter, Side, Back, Expressions, Palette, Props). Expression 4 is plain thick lines, and expression 5 is plain arcs with a warm smile.
+- **`reference/ghost-boy-model-sheet-v5a.jpg`**: the same design without labels, and with a slightly different expression row.
+
+**Known leftovers (both):**
+- A couple of the middle expressions (2 to 4) still carry a very faint tick mark above the eyes that could read as a brow. If it bothers you, remove it in an editor or add "no marks above eyes at all" to the next prompt.
+- The curled hood tail is in both sheets, brown. The decision on whether it is canon is still open.
+- The eyes carry small white highlights, which the original does not.
+- Expressions sit at the same small size, so they are a reference, not final art.
