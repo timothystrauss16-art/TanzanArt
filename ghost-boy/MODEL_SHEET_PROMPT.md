@@ -1,5 +1,7 @@
 # GHOST BOY — Model Sheet & Reusable Image Prompts
 
+> **STATUS (10 Dec 2026):** `CLAUDE.md` in this folder is the creator's brief and takes priority. Its locked look is the original standing design (navy varsity jacket with striped cuffs, black shorts, white-red sneakers, red-pink hood). The outfit in this file and in the v3-v5 model sheets (teal jacket, jeans, brown shoes) was drawn from the park, beach and bedroom scenes and has NOT been approved as the locked look. Treat the outfit sections as **under review** until the creator picks.
+
 Use with `reference/ghost-boy-original-design.jpg` as the reference image whenever the tool allows one. The reference locks the face and proportions better than words can.
 
 ---
