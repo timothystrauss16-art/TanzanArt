@@ -732,9 +732,9 @@ def main():
         with open(os.path.join(OUT, name), 'w') as f:
             f.write(sheet(char, opt))
         print('wrote', name)
-    with open(os.path.join(ROOT, 'lineup.html'), 'w') as f:
+    with open(os.path.join(ROOT, 'lineup-options.html'), 'w') as f:
         f.write(lineup_html())
-    print('wrote lineup.html')
+    print('wrote lineup-options.html')
 
 
 if __name__ == '__main__':
