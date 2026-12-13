@@ -446,6 +446,8 @@ def main():
     elif mode == 'anim':
         S.render.filepath = os.path.join(OUTDIR, 'f_')
         S.frame_step = 2
+        S.render.use_overwrite = False
+        S.render.use_placeholder = True
         bpy.ops.render.render(animation=True)
     bpy.ops.wm.save_as_mainfile(filepath=blend)
 
